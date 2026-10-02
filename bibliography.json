@@ -1,0 +1,1673 @@
+[
+  {
+    "paper_id": "P001",
+    "title": "Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2608.19680"
+  },
+  {
+    "paper_id": "P003",
+    "title": "PrivTune: Efficient and Privacy-Preserving Fine-Tuning of Large Language Models via Device-Cloud Collaboration",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1109/infocom59046.2026.11571688"
+  },
+  {
+    "paper_id": "P005",
+    "title": "Adapting Large Language Models for Encrypted Traffic Analysis Services: An Efficient Realization With Mixture of LoRA Experts",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tsc.2026.3671484"
+  },
+  {
+    "paper_id": "P006",
+    "title": "ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://doi.org/10.1109/tifs.2026.3694661"
+  },
+  {
+    "paper_id": "P015",
+    "title": "Arondight: Red Teaming Large Vision Language Models with Auto-generated Multi-modal Jailbreak Prompts",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1145/3664647.3681379"
+  },
+  {
+    "paper_id": "P022",
+    "title": "Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P034",
+    "title": "LVLM-FDA: Protecting Large Vision-Language Models via Fast Detection of Malicious Attempts",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P035",
+    "title": "LMEraser: Large Model Unlearning via Adaptive Prompt Tuning",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P036",
+    "title": "JBShield: Defending Large Language Models from Jailbreak Attacks through Activated Concept Analysis and Manipulation",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P044",
+    "title": "CALM: Curiosity-Driven Auditing for Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P051",
+    "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2609.19745v1"
+  },
+  {
+    "paper_id": "P053",
+    "title": "Robust Bimanual Vision-Language-Action Models via Embarrassingly Simple Modality Masking",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2608.22419v1"
+  },
+  {
+    "paper_id": "P054",
+    "title": "RoRA: Role-Oriented Regional Allocation for Visual Token Pruning in MLLMs",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2608.07088v1"
+  },
+  {
+    "paper_id": "P056",
+    "title": "From Question Answering to Task Completion: A Survey on Agent System and Harness Design",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2606.20683v1"
+  },
+  {
+    "paper_id": "P057",
+    "title": "Retrieval-Augmented Linguistic Calibration",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2605.19344v2"
+  },
+  {
+    "paper_id": "P059",
+    "title": "Q-Zoom: Query-Aware Adaptive Perception for Efficient Multimodal Large Language Models",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2604.06912v1"
+  },
+  {
+    "paper_id": "P061",
+    "title": "PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2602.19418v1"
+  },
+  {
+    "paper_id": "P065",
+    "title": "Can Large Language Models Express Uncertainty Like Human?",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2509.24202v1"
+  },
+  {
+    "paper_id": "P066",
+    "title": "Catching the Details: Self-Distilled RoI Predictors for Fine-Grained MLLM Perception",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2509.16944v3"
+  },
+  {
+    "paper_id": "P071",
+    "title": "Revisiting Uncertainty Estimation and Calibration of Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2505.23854v1"
+  },
+  {
+    "paper_id": "P072",
+    "title": "VEAttack: Downstream-agnostic Vision Encoder Attack against Large Vision Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2505.17440v2"
+  },
+  {
+    "paper_id": "P076",
+    "title": "Survey of Adversarial Robustness in Multimodal Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2503.13962v1"
+  },
+  {
+    "paper_id": "P077",
+    "title": "Mitigating Object Hallucinations in Large Vision-Language Models via Attention Calibration",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2502.01969v2"
+  },
+  {
+    "paper_id": "P100",
+    "title": "GuideMe: Benchmarking Multi-Domain Task Guidance and Intervention in Streaming Video",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P105",
+    "title": "GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P109",
+    "title": "OpenScan: A Benchmark for Generalized Open-Vocabulary 3D Scene Understanding",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P117",
+    "title": "Unleashing the Potential of Multimodal LLMs for Zero-Shot Spatio-Temporal Video Grounding",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P118",
+    "title": "HOComp: Interaction-Aware Human-Object Composition",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P124",
+    "title": "Language-Guided Salient Object Ranking",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P128",
+    "title": "Hierarchical Cross-Modal Alignment for Open-Vocabulary 3D Object Detection",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P134",
+    "title": "Boosting Weakly Supervised Referring Image Segmentation via Progressive Comprehension",
+    "index_year": 2024,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P148",
+    "title": "Symbiotic Game and Foundation Models for Cyber Deception Operations in Strategic Cyber Warfare",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2403.10570"
+  },
+  {
+    "paper_id": "P185",
+    "title": "Tutorial on Generative Recommendation: Foundations and Frontiers",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P186",
+    "title": "Bridging Personalization and AI: From RAG to Agent",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P187",
+    "title": "Function Calling in Large Language Models: From Fundamentals to Industrial Practice",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P188",
+    "title": "Large Language Model Enhanced Recommender Systems: Methods, Applications and Trends",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P189",
+    "title": "Learning from Spatio-Temporal Data in the LLM Era: Foundations, Models, and Emerging Trends",
+    "index_year": 2025,
+    "primary_domain": "边缘计算、网络与数字孪生",
+    "related_domains": [
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P190",
+    "title": "Sliding Window Attention Training for Efficient Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P192",
+    "title": "How to Utilize Complementary Vision-Text Information for 2D Structure Understanding",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P193",
+    "title": "SkillBrew: Multi-Objective Curation of Skill Banks for LLM Agents",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P194",
+    "title": "LLM4CGDS: Large Language Model-based Agents for Chinese Graded Document Simplification",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P195",
+    "title": "R²-Searcher: Calibrating Retrieval and Reasoning Boundaries for Agentic Search",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P196",
+    "title": "QA-Merging: Query-Adaptive Reasoning via Layer Selective Model Merging",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P197",
+    "title": "From Local Indices to Global Identifiers: Generative Reranking for Recommender Systems via Global Action Space",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P198",
+    "title": "BRIDGE: Bridging Reasoning In Distillation Gap Elimination via Structure-Aware Masking",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P199",
+    "title": "Empowering Cross-Domain Sequential Recommendation with Hybrid Tokenization and Serial-Parallel Decoding",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P201",
+    "title": "Hierarchical Residual Policy Optimization for Generative Recommendations",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P202",
+    "title": "The Best of Both Worlds: Harmonizing Semantic and Hash IDs for Sequential Recommendation",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P204",
+    "title": "Exploring Recommender System Evaluation: A Multi-Modal LLM Agent Framework for A/B Testing",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P205",
+    "title": "TeaRAG: A Token-Efficient Agentic Retrieval-Augmented Generation Framework",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2511.05385"
+  },
+  {
+    "paper_id": "P206",
+    "title": "Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P209",
+    "title": "PoemDirector: A Multi-Agent Context-Adaptive Instructional Mode Selection Framework for Chinese Classical Poetry Video Generation",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P210",
+    "title": "MemSearch-o1: Empowering Large Language Models with Reasoning-Aligned Memory Growth in Agentic Search",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P211",
+    "title": "GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P212",
+    "title": "MTA: A Merge-then-Adapt Framework for Personalized Large Language Models",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P213",
+    "title": "Learning How and What to Memorize: Cognition-Inspired Two-Stage Optimization for Evolving Memory",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P214",
+    "title": "Select Before Use: On the Importance of Reference Model Selection in Preference Alignment",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P215",
+    "title": "Logic Jailbreak: Efficiently Unlocking LLM Safety Restrictions Through Formal Logical Expression",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P216",
+    "title": "Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P217",
+    "title": "AdapTime: Enabling Adaptive Temporal Reasoning in Large Language Models",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P218",
+    "title": "MultiDx: A Multi-Source Knowledge Integration Framework towards Diagnostic Reasoning",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P219",
+    "title": "SEARCH-R: Structured Entity-Aware Retrieval with Chain-of-Reasoning Navigator for Multi-hop Question Answering",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P220",
+    "title": "BalanceSFT: Improving LLM Function Calling with Balanced Training Signals and Data Hardness",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P221",
+    "title": "Can LLMs Hear the Dogwhistle?",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P222",
+    "title": "GFlowGR: Fine-tuning Generative Recommendation Frameworks with Generative Flow Networks",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P223",
+    "title": "LLM-EDT: Large Language Models Enhanced Cross-domain Sequential Recommendation with Dual-phase Training",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P224",
+    "title": "ProEchoMem: Enhancing Long Video Understanding via Multi-Trace Probe-Echo Memory",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P225",
+    "title": "Improving Interpretability of Cognitive Diagnosis Models with LLM-based Semantic Augmentation",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P226",
+    "title": "Personalized Deep Research: A User-Centric Framework, Dataset, and Hybrid Evaluation for Knowledge Discovery",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P227",
+    "title": "DeepResearch-9K: A Challenging Benchmark Dataset of Deep-Research Agent",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P229",
+    "title": "TORepair: Diffusion-based Task-Oriented Error Repair via Differentiable Bi-Level Optimization",
+    "index_year": 2026,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P232",
+    "title": "Multi-agents based User Values Mining for Recommendation",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P233",
+    "title": "AEGI: Anchor Event Guided Inference for TKGQA",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P235",
+    "title": "From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P236",
+    "title": "Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P237",
+    "title": "Fair Decision Utility in Human-AI Collaboration: Interpretable Confidence Adjustment for Humans with Cognitive Disparities",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P241",
+    "title": "Clue2Emo: A Brain-Inspired Framework for Open-Vocabulary Multimodal Emotion Recognition",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P242",
+    "title": "To Search or Not to Search: Aligning the Decision Boundary of Deep Search Agents via Causal Intervention",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P243",
+    "title": "SAGE: Global Semantic Alignment with LLMs for Long-Tail Sequential Recommendation",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P245",
+    "title": "Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P246",
+    "title": "NEZHA: A Zero-sacrifice and Hyperspeed Parallel Decoding Architecture for Generative Recommendations",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P248",
+    "title": "PromptX: A Cognitive Agent Platform with Long-term Memory",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P249",
+    "title": "Function Calling in Large Language Models: Industrial Practices, Challenges, and Future Directions",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P250",
+    "title": "A Survey of Personalization: From RAG to Agent",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P253",
+    "title": "Personalize Before Retrieve: LLM-based Personalized Query Expansion for User-Centric Retrieval",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P255",
+    "title": "Emotion and Intention Guided Multi-Modal Learning for Sticker Response Selection",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P256",
+    "title": "RoSA: RoPE-aware Selective Adaptation for Efficient LLM Fine-Tuning",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P257",
+    "title": "Process vs. Outcome Reward: Which is Better for Agentic RAG Reinforcement Learning",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P258",
+    "title": "Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P259",
+    "title": "GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P264",
+    "title": "CTKGRec: A Context-Aware Temporal Knowledge Graph Reasoning Model for Next POI Recommendation",
+    "index_year": 2026,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P265",
+    "title": "SELF: Surrogate-light Feature Selection with Large Language Models in Deep Recommender Systems",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P268",
+    "title": "Empowering Large Language Model for Sequential Recommendation via Multimodal Embeddings and Semantic IDs",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P269",
+    "title": "Empowering Denoising Sequential Recommendation with Large Language Model Embeddings",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P270",
+    "title": "Contextual Attention Modulation: Towards Efficient Multi-Task Adaptation in Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P272",
+    "title": "PAnDA: Combating Negative Augmentation via Large Language Models for User Cold-Start Recommendations",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P273",
+    "title": "Prompt Tuning as User Inherent Profile Inference Machine",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P274",
+    "title": "ECKGBench: Benchmarking Large Language Models in E-commerce Leveraging Knowledge Graph",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P277",
+    "title": "Agent4Ranking: Semantic Robust Ranking via Personalized Query Rewriting Using Multi-agent LLM",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P278",
+    "title": "Training-free LLM Merging for Multi-task Learning",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P279",
+    "title": "Stepwise Reasoning Error Disruption Attack of LLMs",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P280",
+    "title": "LLMs Trust Humans More, That’s a Problem! Unveiling and Mitigating the Authority Bias in Retrieval-Augmented Generation",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P281",
+    "title": "Model Merging for Knowledge Editing",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P282",
+    "title": "Bridging Relevance and Reasoning: Rationale Distillation in Retrieval-Augmented Generation",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P283",
+    "title": "A Multi-Expert Structural-Semantic Hybrid Framework for Unveiling Historical Patterns in Temporal Knowledge Graphs",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P284",
+    "title": "The Elephant in the Room: Exploring the Role of Neutral Words in Language Model Group-Agnostic Debiasing",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P285",
+    "title": "AI4Reading: Chinese Audiobook Interpretation System Based on Multi-Agent Collaboration",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P287",
+    "title": "Swarm Intelligence in Geo-Localization: A Multi-Agent Large Vision-Language Model Collaborative Framework",
+    "index_year": 2025,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P290",
+    "title": "Put Teacher in Student’s Shoes: Cross-Distillation for Ultra-compact Model Compression Framework",
+    "index_year": 2025,
+    "primary_domain": "边缘计算、网络与数字孪生",
+    "related_domains": [
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P292",
+    "title": "NoteLLM-2: Multimodal Large Representation Models for Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P294",
+    "title": "Large Language Model Enhanced Recommender Systems: A Survey",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P299",
+    "title": "PAD: Large Language Models Enhancing Sequential Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P300",
+    "title": "Bridge the Domains: Large Language Models Enhanced Cross-domain Sequential Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P302",
+    "title": "FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P304",
+    "title": "ZeroED: Hybrid Zero-Shot Error Detection with Large Language Model Reasoning",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P308",
+    "title": "LLM4Rerank: LLM-based Auto-Reranking Framework for Recommendations",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P310",
+    "title": "SampleLLM: Optimizing Tabular Data Synthesis in Recommendations",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P312",
+    "title": "TAPO: Task-Referenced Adaptation for Prompt Optimization",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P313",
+    "title": "GARLIC: GPT-Augmented Reinforcement Learning with Intelligent Control for Vehicle Dispatching",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P314",
+    "title": "LLMEmb: Large Language Model Can Be a Good Embedding Generator for Sequential Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P315",
+    "title": "POI-Enhancer: An LLM-based Semantic Enhancement Framework for POI Representation Learning",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P316",
+    "title": "LLM-Powered Efficient User Simulator for Recommender System",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P318",
+    "title": "Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P319",
+    "title": "LLMTreeRec: A Tree-based Large Language Model Framework for Cold-start Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P321",
+    "title": "LLM-ESR: Large Language Models Enhancement for Long-tailed Sequential Recommendation",
+    "index_year": 2024,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P322",
+    "title": "G3: An Effective and Adaptive Framework for Worldwide Geolocalization Using Large Multi-Modality Models",
+    "index_year": 2024,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P325",
+    "title": "Seeing is NOT Always Believing! Unveiling the True Symmetric Moral Consistency of Large Language Models",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P326",
+    "title": "A Unified Framework for Multi-Domain CTR Prediction via Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P327",
+    "title": "Mitigating Hallucinations of Large Language Models in Medical Domain via Contrastive Decoding",
+    "index_year": 2024,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P328",
+    "title": "Large Language Models for Generative Information Extraction: A Survey",
+    "index_year": 2024,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P333",
+    "title": "LLM4MSR: An Effective Efficient Interpretable LLM-Enhanced Paradigm for Multi-Scenario Recommendation",
+    "index_year": 2024,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P335",
+    "title": "Editing Factual Knowledge and Explanatory Ability of Medical Large Language Models",
+    "index_year": 2024,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P338",
+    "title": "Multi-turn Classroom Dialogue Dataset: Assessing Student Performance from One-on-one Conversations",
+    "index_year": 2024,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P340",
+    "title": "Recommender Systems in the Era of Large Language Models (LLMs)",
+    "index_year": 2024,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P365",
+    "title": "Better Eyes, Better Thoughts: Why Vision Chain-of-Thought Fails in Medicine",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2603.06665"
+  }
+]
