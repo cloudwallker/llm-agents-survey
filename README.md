@@ -4,21 +4,21 @@
 
 **Understand reasoning, retrieval, multimodal perception and agent systems. Connect research questions to equations, compare representative and recent work, and follow paper-level evidence notes.**
 
-English | [中文](README_ZH.md)
+English | [中文](<README_ZH.md>)
 
-[Review](docs/review.md) · [Representative research](docs/representative-research.md) · [Reading guide](docs/reading-guide.md) · [Paper catalog](docs/catalog.md)
+[Review](<%E7%BB%BC%E8%BF%B0.md>) · [Representative research](<%E7%BB%BC%E8%BF%B0.md#representative-research>) · [Reading guide](<%E7%BB%BC%E8%BF%B0.md#reading-guide>) · [Paper catalog](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/README.md>)
 
-![Literature learning map](assets/cover.svg)
+![Literature learning map](<assets/cover.svg>)
 
 *Concept diagram of the review workflow.*
 
 ## Start reading
 
-The study documents and paper cards are written in **Chinese**. This English entry point describes their scope and navigation.
+The study documents and thematic paper discussions are written in **Chinese**. This English entry point describes their scope and navigation.
 
-1. Follow the [reading guide](docs/reading-guide.md) for prerequisites and small worked examples.
-2. Read the [field review](docs/review.md) for the research map, methods, equations and limitations.
-3. Compare [representative and recent research](docs/representative-research.md), then consult the [catalog](docs/catalog.md) and individual paper cards.
+1. Follow the [reading guide](<%E7%BB%BC%E8%BF%B0.md#reading-guide>) for prerequisites and small worked examples.
+2. Read the [field review](<%E7%BB%BC%E8%BF%B0.md>) for the research map, methods, equations and limitations.
+3. Compare [representative and recent research](<%E7%BB%BC%E8%BF%B0.md#representative-research>), then consult the [catalog](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/README.md>) and individual thematic paper discussions.
 
 No software installation is required. Markdown equations are intended for a math-capable renderer such as GitHub.
 
@@ -26,11 +26,11 @@ No software installation is required. Markdown equations are intended for a math
 
 | Material | Purpose |
 | --- | --- |
-| [Field review](docs/review.md) | Research questions, methods, formulas and evidence boundaries |
-| [Representative research](docs/representative-research.md) | Foundational and recent directions, with source links |
-| [Reading guide](docs/reading-guide.md) | General learning stages and verification exercises |
-| [Paper catalog](docs/catalog.md) | 43 primary-domain papers, 92 cross-domain papers, 0 additional reading references |
-| [Bibliography](bibliography.json) | Public titles, index years, classifications, evidence levels and source links |
+| [Field review](<%E7%BB%BC%E8%BF%B0.md>) | Research questions, methods, formulas and evidence boundaries |
+| [Representative research](<%E7%BB%BC%E8%BF%B0.md#representative-research>) | Foundational and recent directions, with source links |
+| [Reading guide](<%E7%BB%BC%E8%BF%B0.md#reading-guide>) | General learning stages and verification exercises |
+| [Paper catalog](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/README.md>) | 43 primary-domain papers, 92 cross-domain papers, 0 additional reading references |
+| [Bibliography](<bibliography.json>) | Public titles, index years, classifications, evidence levels and source links |
 
 The cards cover 15 full-text-section checks, 84 abstract-level checks, and 36 title-only entries. A full-text-section check means that relevant sections were consulted; it does not imply exhaustive reading. Abstract-only and title-only entries are labeled and do not establish detailed methods or results.
 
@@ -39,3 +39,15 @@ The verification cutoff is **2026-10-02**. This is a curated, evolving review ra
 ## Sources and corrections
 
 The reviews are educational summaries with links to original papers and official publication pages. Paper titles and research credit remain with their authors. Source links are provided instead of redistributing paper PDFs. Numerical or theoretical claims should be checked against the cited version and its assumptions. Corrections should identify the paper, version and supporting source.
+
+
+## Read by research theme
+
+Papers are grouped into chapters; each entry uses its full original title. The discussions are written in Chinese.
+
+- [检索增强生成与知识组织](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/01-%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E4%B8%8E%E7%9F%A5%E8%AF%86%E7%BB%84%E7%BB%87.md>)（11）
+- [工具使用与智能体协作](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/02-%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93%E5%8D%8F%E4%BD%9C.md>)（23）
+- [多模态理解与感知](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/03-%E5%A4%9A%E6%A8%A1%E6%80%81%E7%90%86%E8%A7%A3%E4%B8%8E%E6%84%9F%E7%9F%A5.md>)（18）
+- [模型训练与高效推理](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/04-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E4%B8%8E%E9%AB%98%E6%95%88%E6%8E%A8%E7%90%86.md>)（27）
+- [模型安全与可靠评估](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/05-%E6%A8%A1%E5%9E%8B%E5%AE%89%E5%85%A8%E4%B8%8E%E5%8F%AF%E9%9D%A0%E8%AF%84%E4%BC%B0.md>)（31）
+- [语言模型的领域应用](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/06-%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E9%A2%86%E5%9F%9F%E5%BA%94%E7%94%A8.md>)（25）
