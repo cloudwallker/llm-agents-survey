@@ -51,3 +51,11 @@ Papers are grouped into chapters; each entry uses its full original title. The d
 - [模型训练与高效推理](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/04-%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%E4%B8%8E%E9%AB%98%E6%95%88%E6%8E%A8%E7%90%86.md>)（27）
 - [模型安全与可靠评估](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/05-%E6%A8%A1%E5%9E%8B%E5%AE%89%E5%85%A8%E4%B8%8E%E5%8F%AF%E9%9D%A0%E8%AF%84%E4%BC%B0.md>)（31）
 - [语言模型的领域应用](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/06-%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E9%A2%86%E5%9F%9F%E5%BA%94%E7%94%A8.md>)（25）
+
+## Export references
+
+Create a UTF-8 RIS file from selected paper IDs in reading order. Omit the IDs to export the entire catalog. Each record includes its title, source link and research domains. The catalog year and evidence level are saved as a note.
+
+```sh
+python export_ris.py P001 P003 --output reading.ris
+```
